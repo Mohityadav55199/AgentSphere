@@ -30,7 +30,7 @@
     "@langchain/google-genai": "^2.3.5",
     "@langchain/langgraph": "^1.7.2",
     "@langchain/langgraph-checkpoint-postgres": "^1.1.2",
-    "@langchain/mcp-adapters": "^1.1.4",
+    "@langchain/mcp-adapters": "^2.0.3",
     "@langchain/openai": "^1.8.2",
     "@langfuse/langchain": "^5.14.0",
     "@langfuse/otel": "^5.14.0",
